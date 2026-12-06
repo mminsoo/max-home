@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-27T01:27:33.241Z",
-  "lastCheckedAt": "2026-12-05T23:47:39.142Z",
+  "lastUpdated": "2026-12-06T05:40:35.184Z",
+  "lastCheckedAt": "2026-12-06T05:40:35.184Z",
   "visits": [
     {
       "id": "01b8e80a-4634-4cce-b1a9-29bfc632afc9",
@@ -27,7 +27,7 @@
       "end_date": "2027-01-03",
       "arrival_period": "night",
       "departure_period": "night",
-      "status": "planning"
+      "status": "confirmed"
     },
     {
       "id": "4b70370b-e313-4f8c-9b70-80d132de437e",
